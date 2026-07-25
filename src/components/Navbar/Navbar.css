@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: auto;
+    background-image: url(../../assets/images/imgi_46_MTN-MIP-Desktop_Web_Banner-01.jpeg);
+    background-position: top center;
+    background-size: 100% 80vh;
+    background-repeat: no-repeat;
+    padding-top: 20px;
+}
+nav{
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #FFCB05;
+    display: flex;
+    position: sticky;
+    z-index: 999;
+    top: 0;
+    border-radius: 8px;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+}
+.navbar img{
+    width: 90px;
+}
+.head{
+    display: flex;
+    gap: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.head a{
+    text-decoration: none;
+    color: #4D4C26;
+    font-weight: 500;
+    font-size: 19px;
+}
+.details{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    color: #4D4C26;
+    font-size: 18px;
+}
+.details i {
+    cursor: pointer;
+}
+.details select{
+    background: none;
+    border: none;
+}
+
+.hamburger {
+    display: none;
+}
+
+
+/*NAVBAR RESPONSIVENESS */
+@media (max-width: 900px) {
+    body {
+        background-image: url(../../assets/images/imgi_47_MTN-MIP-Mobile_Web_Banner-02-1.png);
+        background-size: 100% 60vh;
+        padding-top: 10px;
+    }
+}
+@media (max-width: 1024px) {
+    nav {
+        width: 92% !important;
+        padding: 10px !important;
+        border-radius: 10px !important;
+    }
+    .fa-globe{
+        display: none;
+    }
+    .fa-chevron-down{
+        display: none;
+    }
+    .head {
+        gap: 20px;
+    }
+    .head a {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 900px) {
+    nav {
+        width: 100%;
+        padding: 15px 20px;
+        border-radius: 0;
+    }
+    
+    .navbar {
+        justify-content: space-between;
+    }
+    
+    .hamburger {
+        display: block;
+        cursor: pointer;
+        color: #4D4C26;
+        font-size: 24px;
+        order: 3;
+    }
+    
+    .details {
+        order: 2;
+        margin-left: auto;
+        margin-right: 20px;
+    }
+    
+    .head {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: calc(100% + 15px);
+        left: -20px;
+        right: -20px;
+        background-color: #FFCB05;
+        padding: 20px 0;
+        gap: 20px;
+        align-items: center;
+        border-top: 1px solid rgba(77, 76, 38, 0.15);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+    }
+    
+    .head.active {
+        display: flex;
+    }
+    
+    .head a {
+        width: 100%;
+        text-align: center;
+        padding: 5px 0;
+    }
+}

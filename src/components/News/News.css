@@ -1,0 +1,248 @@
+.news-section {
+  max-width: 80%;
+  width: 100%;
+  margin: 100px auto;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 25px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.tab-btn {
+  width: 250px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 10px 30px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color:  #1a1a1a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+  background-color: #FFCB05;
+  border-color: #FFCB05;
+}
+
+.tab-btn:hover:not(.active) {
+  background-color: #f0f0f0;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.featured-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-card .card-image {
+  width: 100%;
+  height: 480px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.bg-yellow {
+  background-color: #FFCB05;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-card {
+  background-color: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-bottom: 3px solid #FFCB05;
+  width: 80%;
+  height: auto;
+  min-height: 250px;
+  margin: -80px auto 0 auto;
+  position: relative;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.side-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.side-card {
+  display: flex;
+  position: relative;
+  align-items: center;
+  cursor: pointer;
+}
+
+.side-card .card-image {
+  width: 400px;
+  height: 330px;
+  border-radius: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.floating-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 3px solid #FFCB05;
+  margin-left: -50px;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.category {
+  font-size: 14px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color:  #1a1a1a;
+  letter-spacing: 0.5px;
+}
+
+.date {
+  font-size: 20px;
+  color:  #1a1a1a;
+  font-weight: 500;
+}
+
+.card-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color:  #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.card-excerpt {
+  font-size: 0.75rem;
+  color:  #1a1a1a;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.read-more {
+  display: flex;
+  font-size: 0.75rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 800;
+  gap: 20px!important;
+  align-items: center;
+  color:  #1a1a1a;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: opacity 0.2s;
+}
+.read-more i{
+  font-size: 12px;
+}
+.read-more:hover {
+  opacity: 0.7;
+}
+
+.footer-cta {
+  text-align: center;
+}
+
+.btn-dark {
+  display: inline-block;
+  background-color:  #1a1a1a;
+  color: white;
+  padding: 15px 40px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: background 0.3s;
+}
+
+.btn-dark:hover {
+  background-color: rgb(230, 218, 218);
+  color: #1a1a1a;
+}
+
+/* NEWS RESPONSIVENESS */
+@media (max-width: 1024px) {
+  .news-section {
+    max-width: 90%;
+  }
+  .side-card .card-image {
+    width: 300px;
+    height: 280px;
+  }
+  .section-title {
+    font-size: 2.8rem;
+  }
+  .overlay-card{
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 850px) {
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .side-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .side-card .card-image {
+    width: 100%;
+    height: 250px;
+  }
+  
+  .floating-card {
+    margin-left: auto !important;
+    margin-top: -50px;
+    width: 100% !important;
+  }
+  
+  .tabs {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .tab-btn {
+    width: auto;
+    flex: 1 1 150px;
+    padding: 10px 15px;
+  }
+}

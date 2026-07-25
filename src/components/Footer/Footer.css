@@ -1,0 +1,108 @@
+.footer{
+    width: 100%;
+    padding: 20px;
+    background: #202020;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.footer-head{
+    width: 100%;
+    padding-top: 80px;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer-head h4{
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.footer-head li{
+    list-style: none;
+    font-size: 16px;
+    line-height: 2;
+}
+.footer li a{
+    text-decoration: none;
+    color: #878787;
+}
+.footer-head li a:hover{
+    color: #967c16;
+}
+
+hr{
+    width: 80%;
+    border: none;
+    height: 3px;
+    margin: auto;
+    background: #404040;
+}
+
+.mtn-footer{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-around;
+}
+.mtn-footer p{
+    color: white;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.logo-mtn{
+    display: flex;
+    gap: 30px;
+}
+.logo-mtn a{
+    font-size: 12px;
+    text-decoration: none;
+    color: #FACD14;
+    margin-bottom: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.footer img{
+    width: 100px;
+    position: absolute;
+    right: 30px;
+}
+
+/* FOOTER RESPONSIVENESS */
+@media (max-width: 991px) {
+    .footer {
+        padding: 40px 20px;
+    }
+    .footer-head {
+        padding-top: 80px;
+        margin-bottom: 50px;
+        justify-content: space-between;
+    }
+    .footer-details {
+        flex: 1 1 calc(33.333% - 20px);
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-details {
+        flex: 1 1 calc(50% - 15px);
+    }
+    .mtn-footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+    .logo-mtn {
+        justify-content: center;
+    }
+    .logo-mtn a {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .footer-details {
+        flex: 1 1 100%;
+    }
+}

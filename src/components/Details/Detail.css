@@ -1,0 +1,339 @@
+.container{
+    width: 100%;
+    margin-top: 35px;
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.detail-1{
+    width: 12%;
+    padding: 50px 20px;
+    border: 1px solid white;
+    border-radius: 8px;
+    background: white;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    text-align: center;
+}
+.detail-1 img{
+    margin-bottom: 40px;
+}
+.detail-1 p{
+    font-size: 22px;
+    font-weight: 400;
+}
+.detail-1:hover{
+    background-color: #ccc;
+}
+
+.platform-con{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+}
+.platform-container h1{
+    font-size: 80px;
+    font-weight: 600;
+    font-variant: normal;
+    font-style: italic;
+    margin-bottom: 20px;
+    margin-left: 200px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.platform-1{
+    width: 28%;
+    border: none;
+    border-radius: 20px;
+    object-fit: cover;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+}
+.platform-1 img{
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.position-1{
+    width: 50% !important;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    height: auto !important;
+}
+.platform-1 p{
+    width: 55%;
+    position: absolute;
+    top: 110px;
+    left: 30px;
+    font-size: 20px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.fa-arrow-right{
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    color: white;
+    font-size: 40px;
+}
+
+.ceo-1{
+    width: 90%;
+    padding: 30px;
+    margin: 150px auto;
+    border-radius: 30px;
+    background-color: #F8B906;
+    object-fit: cover;
+    display: flex;
+    align-items: center;
+}
+.ceo-1 img{
+    margin-right: 20px;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+.ceo-2{
+    width: 100%;
+    padding: 20px;
+    margin-left: 150px;
+}
+.ceo-2 h1{
+    width: 60%;
+    padding: 20px;
+    font-size: 60px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+}
+.ceo-2 span{
+    color: white;
+}
+.ceo-2 p{
+    width: 50%;
+    font-size: 25px;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.ceo-2 h5{
+    font-size: 20px;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+}
+.ceo-2 h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.ceo-2 button{
+    width: 23%;
+    border: none;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #4C4C4C;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+}
+.ceo-2 button:hover{
+    background-color: black;
+    color: white;
+}
+
+.achievement-con{
+    width: 100%;
+    padding-top: 250px;
+    background-image: url(../../assets/images/imgi_60_Artboard-67@1.5x-2.jpeg);
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.achievement-con h1{
+    width: 600px;
+    font-size: 65px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+    color: #F8B906;
+    margin-left: 200px;
+    margin-bottom: 20px;
+}
+.achievement-con span{
+    color: white;
+}
+
+.achievement-1{
+    width: 25%;
+    background-color: rgba(131, 131, 104,0.4);
+    border: 2px solid rgba(131, 131, 104,0.4);
+    padding: 40px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.achievement-1 img{
+    width: 60px;
+}
+.achievement-1 h2{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.achievement-1 p{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+}
+.cover{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* DETAILS RESPONSIVENESS */
+@media (max-width: 1024px) {
+    .detail-1 {
+        width: 30%;
+        padding: 30px 15px;
+    }
+    .platform-container h1 {
+        font-size: 50px;
+        margin-left: 5%;
+    }
+    .platform-con {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .platform-1 {
+        width: 45%;
+        height: 380px;
+    }
+    .platform-1 p{
+        top: 140px !important;
+        left: 30px;
+    }
+    .ceo-1 {
+        flex-direction: column;
+        padding: 20px;
+        align-items: center;
+    }
+    .ceo-2 {
+        margin-left: 0;
+        text-align: center;
+        padding: 10px;
+    }
+    .ceo-2 h1 {
+        font-size: 45px;
+        width: 100%;
+    }
+    .ceo-2 p {
+        font-size: 20px;
+        width: 100%;
+    }
+    .ceo-2 button{
+        width: 80%;
+        padding: 15px;
+    }
+    .ceo-1 img {
+        height: auto;
+        max-height: 500px;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    .achievement-con{
+        padding: 20px;
+    }
+    .achievement-con h1 {
+        font-size: 50px;
+        margin-left: 5%;
+        width: auto;
+    }
+    .cover {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .achievement-1 {
+        width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        gap: 15px;
+    }
+    .detail-1 {
+        width: 45%;
+        padding: 25px 15px;
+    }
+    .detail-1 img {
+        margin-bottom: 20px;
+    }
+    .detail-1 p {
+        font-size: 18px;
+    }
+    .platform-container h1 {
+        font-size: 36px;
+        text-align: center;
+        margin-left: 0;
+    }
+    .platform-1 {
+        width: 100%;
+        height: 320px;
+    }
+    .platform-1 p {
+        font-size: 16px;
+        top: 120px;
+        width: 70%;
+    }
+    .ceo-2 h1 {
+        font-size: 32px;
+    }
+    .ceo-2 p {
+        font-size: 16px;
+    }
+    .ceo-1 img {
+        max-height: 300px;
+    }
+    .achievement-con {
+        padding-top: 50px;
+        height: auto;
+    }
+    .achievement-con h1 {
+        font-size: 36px;
+        text-align: center;
+        margin-left: 0;
+        width: auto;
+    }
+    .achievement-1 {
+        width: 100%;
+        padding: 30px 20px;
+    }
+    .achievement-1 h2 {
+        font-size: 22px;
+    }
+    .achievement-1 p {
+        font-size: 15px;
+    }
+}
